@@ -1,0 +1,21 @@
+{
+  "name": "philip-ben-addy-portfolio",
+  "version": "1.0.0",
+  "description": "Premium, interactive portfolio website for Philip Ben-Addy",
+  "main": "index.html",
+  "scripts": {
+    "dev": "http-server -p 3000"
+  },
+  "keywords": [
+    "portfolio",
+    "vanilla-js",
+    "glassmorphism",
+    "cybersecurity",
+    "frontend-engineer"
+  ],
+  "author": "Philip Ben-Addy",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

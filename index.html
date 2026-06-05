@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Philip Ben-Addy — Security-Centric Front-end Engineer</title>
+  <meta name="description" content="Portfolio of Philip Ben-Addy, a Security-Centric Front-end Engineer & IT Manager with 5+ years of experience building secure, high-performance dashboards and interfaces using Vue.js, Next.js, and Vanilla JS.">
+  
+  <!-- Styling Sheet -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Ambient Mesh Gradient Background -->
+  <div class="bg-ambient">
+    <div class="ambient-blob blob-1"></div>
+    <div class="ambient-blob blob-2"></div>
+  </div>
+
+  <!-- Cursor-Reactive Glow -->
+  <div class="cursor-glow" id="glow"></div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        PHILIP BEN-ADDY<span class="logo-dot"></span>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="#expertise">Expertise</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+      </ul>
+      
+      <div class="nav-actions">
+        <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+
+        <!-- Theme Switch Toggle Button -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+          <!-- Moon Icon -->
+          <svg class="moon-icon" viewBox="0 0 24 24">
+            <path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/>
+          </svg>
+          <!-- Sun Icon -->
+          <svg class="sun-icon" viewBox="0 0 24 24">
+            <path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1zm0 15a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1zM5.22 5.22a1 1 0 0 1 1.41 0l1.42 1.42a1 1 0 0 1-1.42 1.42L5.22 6.64a1 1 0 0 1 0-1.42zm10.72 10.72a1 1 0 0 1 1.41 0l1.42 1.42a1 1 0 1 1-1.42 1.42l-1.42-1.42a1 1 0 0 1 0-1.41zM2 12a1 1 0 0 1 1-1h2a1 1 0 1 1 0 2H3a1 1 0 0 1-1-1zm15 0a1 1 0 0 1 1-1h2a1 1 0 1 1 0 2h-2a1 1 0 0 1-1-1zM6.64 17.36a1 1 0 0 1 0 1.42l-1.42 1.42a1 1 0 1 1-1.42-1.42l1.42-1.42a1 1 0 0 1 1.42 0zm10.72-10.72a1 1 0 0 1 0 1.42l-1.42 1.42a1 1 0 1 1-1.42-1.42l1.42-1.42a1 1 0 0 1 1.42 0z"/>
+          </svg>
+        </button>
+        
+        <a href="#contact" class="btn-nav">Connect</a>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <ul class="mobile-nav-links">
+        <li><a href="#expertise">Expertise</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li class="mobile-cta"><a href="#contact" class="btn-nav">Connect</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <!-- Hero Section -->
+  <header class="hero-section">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-pulse"></span>
+            <span data-scramble-hover="Security-Centric Frontend Engineer">Security-Centric Frontend Engineer</span>
+          </div>
+          
+          <h1 class="hero-title">
+            Engineering secure, <br>
+            <span data-scramble-scroll="high-performance">high-performance</span> interfaces.
+          </h1>
+          
+          <p class="hero-description">
+            I am a Front-End Engineer & IT Manager with 5+ years of experience building secure, scalable dashboards across modern web stacks. I bridge UI/UX craftsmanship with security best practices, vulnerability management, and network forensics.
+          </p>
+          
+          <div class="hero-buttons">
+            <a href="#projects" class="btn-primary">View Projects</a>
+            <a href="#experience" class="btn-secondary">Experience</a>
+          </div>
+        </div>
+        
+        <div class="hero-visual">
+          <div class="ring-2 cyber-ring"></div>
+          <div class="ring-1 cyber-ring"></div>
+          <div class="cyber-shield">
+            <!-- Security Shield SVG -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Technical Expertise Section -->
+  <section class="section-padding" id="expertise">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01 / Skill matrix</span>
+        <h2 class="section-title" data-scramble-scroll="Technical Expertise">Technical Expertise</h2>
+      </div>
+      
+      <div class="spot-grid">
+        <!-- Frameworks & Runtimes -->
+        <div class="spot-card">
+          <div class="num">01</div>
+          <div class="icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+          </div>
+          <div class="spot-card-content">
+            <h3 data-scramble-hover="Frameworks & Runtimes">Frameworks & Runtimes</h3>
+            <ul>
+              <li>Vue.js (Component Architecture)</li>
+              <li>Next.js 15 (App Router)</li>
+              <li>React 19 & TypeScript 5</li>
+              <li>Vanilla JavaScript (ES5/ES6+)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Front-End & UI -->
+        <div class="spot-card">
+          <div class="num">02</div>
+          <div class="icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="3" y1="9" x2="21" y2="9"></line>
+              <line x1="9" y1="21" x2="9" y2="9"></line>
+            </svg>
+          </div>
+          <div class="spot-card-content">
+            <h3 data-scramble-hover="Front-End & UI Design">Front-End & UI Design</h3>
+            <ul>
+              <li>HTML5, SCSS, Tailwind CSS 3</li>
+              <li>Glassmorphism & Light/Dark Themes</li>
+              <li>Radix UI & shadcn-style systems</li>
+              <li>Responsive Layouts & Grid Architecture</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Canvas & Animation -->
+        <div class="spot-card">
+          <div class="num">03</div>
+          <div class="icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+            </svg>
+          </div>
+          <div class="spot-card-content">
+            <h3 data-scramble-hover="Interactive & Canvas">Interactive & Canvas</h3>
+            <ul>
+              <li>HTML5 Canvas API (Charting)</li>
+              <li>GPU-Accelerated Rendering</li>
+              <li>CSS3 Keyframes & 3D Transforms</li>
+              <li>Framer Motion 10 Interactions</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Data Handling & REST APIs -->
+        <div class="spot-card">
+          <div class="num">04</div>
+          <div class="icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="16.5" y1="9.4" x2="7.5" y2="4.21"></line>
+              <polyline points="21 16 12 21 3 16"></polyline>
+              <polyline points="21 8.5 12 13.5 3 8.5"></polyline>
+              <polyline points="12 22 12 13.5"></polyline>
+              <polyline points="12 13.5 12 2"></polyline>
+            </svg>
+          </div>
+          <div class="spot-card-content">
+            <h3 data-scramble-hover="Data & REST APIs">Data & REST APIs</h3>
+            <ul>
+              <li>Axios & Native Fetch API</li>
+              <li>TanStack Table v8 Integration</li>
+              <li>Large Dataset Pagination & Filtering</li>
+              <li>CORS Handling & Error fallbacks</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Infrastructure & Systems -->
+        <div class="spot-card">
+          <div class="num">05</div>
+          <div class="icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+              <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+              <line x1="6" y1="6" x2="6.01" y2="6"></line>
+              <line x1="6" y1="18" x2="6.01" y2="18"></line>
+            </svg>
+          </div>
+          <div class="spot-card-content">
+            <h3 data-scramble-hover="Systems & Networks">Systems & Networks</h3>
+            <ul>
+              <li>Linux (RHEL, Ubuntu, CentOS)</li>
+              <li>Windows Server Administration</li>
+              <li>Docker-ready Environments</li>
+              <li>cPanel, DNS, SSL & Email Management</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Security & Forensics -->
+        <div class="spot-card">
+          <div class="num">06</div>
+          <div class="icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
+          </div>
+          <div class="spot-card-content">
+            <h3 data-scramble-hover="Security & Forensics">Security & Forensics</h3>
+            <ul>
+              <li>SIEM (Splunk, QRadar)</li>
+              <li>Nessus, Nmap & Wireshark</li>
+              <li>FireEye, TCP/IP Security</li>
+              <li>OSI Network Layer Auditing</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Experience Section -->
+  <section class="section-padding" id="experience" style="background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02 / Professional Timeline</span>
+        <h2 class="section-title" data-scramble-scroll="Work Experience">Work Experience</h2>
+      </div>
+      
+      <div class="timeline">
+        <!-- Accolm -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-meta">
+            <span class="timeline-date">April 2024 - Present</span>
+            <span class="timeline-company">Accolm, Stockholm, Sweden (Remote)</span>
+          </div>
+          <h3 class="timeline-title">Front-End Engineer</h3>
+          <p class="timeline-desc">Architected and developed a comprehensive Vue.js-based customer management dashboard featuring 8+ interactive, draggable widgets and real-time data visualization.</p>
+          <ul class="timeline-bullets">
+            <li>Designed and implemented modular Vue.js component architecture across 15+ feature-rich pages, optimizing page response times.</li>
+            <li>Integrated RESTful API endpoints using Axios with comprehensive error handling, loading states, and notification workflows.</li>
+            <li>Built advanced CRUD interfaces with modal-based states for products, companies, and system maintenance.</li>
+            <li>Optimized layout rendering using Flexbox to eliminate scrolling anomalies and pagination mechanisms to manage heavy datasets.</li>
+            <li>Collaborated with backend teams to enforce secure session management, role-based UI rendering, and CORS policy audits.</li>
+          </ul>
+        </div>
+
+        <!-- Anyit Solutions -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-meta">
+            <span class="timeline-date">Sept 2022 - Aug 2023</span>
+            <span class="timeline-company">Anyit Solutions GH. Limited (Remote)</span>
+          </div>
+          <h3 class="timeline-title">Front-End Engineer</h3>
+          <p class="timeline-desc">Managed hosting infrastructure and developed corporate websites, translating client business requirements into performant front-end code.</p>
+          <ul class="timeline-bullets">
+            <li>Administered hosting environments through cPanel, configuring custom domains, subdomains, DNS records, and SSL certificates.</li>
+            <li>Provisioned secure mail pipelines (POP/IMAP/SMTP) and resolved synchronization and authentication anomalies.</li>
+            <li>Developed new responsive websites using HTML, CSS (Flexbox/Grid), and Vanilla JS, ensuring clean SEO structures.</li>
+            <li>Executed website migrations and updates, guaranteeing zero downtime and maintaining search engine page-ranking.</li>
+          </ul>
+        </div>
+
+        <!-- Medjay Limited -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-meta">
+            <span class="timeline-date">July 2018 - Sep 2022</span>
+            <span class="timeline-company">Medjay Limited, Arlington, Virginia (Hybrid)</span>
+          </div>
+          <h3 class="timeline-title">IT Manager</h3>
+          <p class="timeline-desc">Led a development team focused on designing, building, and deploying digital library systems in local server environments.</p>
+          <ul class="timeline-bullets">
+            <li>Directed front-end development of the digital library application utilizing JavaScript and Vue.js.</li>
+            <li>Configured secure local server networks and coordinated team members to map technical requirements to modular UI components.</li>
+            <li>Designed branded hotspot login portals for MikroTik routers, integrating secure authentication flows via RouterOS.</li>
+            <li>Optimized login latency and cross-browser layouts to improve network throughput and client onboarding success.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Personal Projects Section -->
+  <section class="section-padding" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03 / Case Studies</span>
+        <h2 class="section-title" data-scramble-scroll="Featured Projects">Personal Projects</h2>
+      </div>
+      
+      <div class="projects-grid">
+        <!-- DRESNR -->
+        <div class="project-card">
+          <div class="spotlight"></div>
+          <div class="project-content">
+            <span class="project-year">2026 / Zero-Dependency Platform</span>
+            <h3 class="project-title" data-scramble-hover="DRESNR">DRESNR — Financial Intelligence Hub</h3>
+            <p class="project-desc">
+              A full-featured financial intelligence dashboard constructed entirely from scratch using pure HTML, CSS, and Vanilla JavaScript with no external framework overhead.
+            </p>
+            <div class="project-tags">
+              <span>Vanilla JS</span>
+              <span>Canvas API</span>
+              <span>3D Transforms</span>
+              <span>Glassmorphism</span>
+              <span>REST Fallbacks</span>
+            </div>
+            <ul style="list-style: none; margin-bottom: 24px; font-size: 13px; color: var(--muted);">
+              <li style="margin-bottom: 6px;">✔ Custom charting engine via requestAnimationFrame</li>
+              <li style="margin-bottom: 6px;">✔ Multi-source API integration with fallback recovery</li>
+              <li style="margin-bottom: 6px;">✔ Real-time stock ticker with GPU-optimized rendering</li>
+              <li style="margin-bottom: 6px;">✔ GDPR-compliant AdSense & Cookie management</li>
+            </ul>
+            <a href="#" class="project-link">Explore Case Study</a>
+          </div>
+        </div>
+
+        <!-- i2 Communications -->
+        <div class="project-card">
+          <div class="spotlight"></div>
+          <div class="project-content">
+            <span class="project-year">2025 / Corporate Portal</span>
+            <h3 class="project-title" data-scramble-hover="i2 Communications">i2 Communications</h3>
+            <p class="project-desc">
+              Full corporate site design and deployment for a multi-national BPO/BPM firm operating across Ghana, Kenya, Egypt, and South Africa.
+            </p>
+            <div class="project-tags">
+              <span>HTML5 / SCSS</span>
+              <span>Flexbox Grid</span>
+              <span>Hosting Sync</span>
+              <span>SEO Audit</span>
+              <span>DNS/SSL Lock</span>
+            </div>
+            <ul style="list-style: none; margin-bottom: 24px; font-size: 13px; color: var(--muted);">
+              <li style="margin-bottom: 6px;">✔ Full service catalog (Data Analysis, Call Center operations)</li>
+              <li style="margin-bottom: 6px;">✔ Deployed and optimized live at i2comms.org</li>
+              <li style="margin-bottom: 6px;">✔ Highly responsive multi-section layouts</li>
+            </ul>
+            <a href="https://i2comms.org" target="_blank" rel="noopener noreferrer" class="project-link">View Live Website</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education & Certifications Section -->
+  <section class="section-padding" id="education" style="background: var(--surface); border-top: 1px solid var(--border);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04 / Credentials</span>
+        <h2 class="section-title" data-scramble-scroll="Education & Credentials">Education & Certs</h2>
+      </div>
+      
+      <div class="edu-grid">
+        <!-- Education -->
+        <div class="edu-card">
+          <span class="section-tag" style="margin-bottom: 8px;">Degree</span>
+          <h3 class="edu-title">Bachelor of Science in Computer Software Engineering</h3>
+          <p class="edu-school">The Ghana-India Kofi Annan Centre of Excellence in ICT (AITI-KACE)</p>
+          <span class="edu-date">May 2017 - August 2021</span>
+        </div>
+
+        <!-- Certifications -->
+        <div class="cert-card">
+          <span class="section-tag" style="margin-bottom: 16px;">Security Clearances</span>
+          <div class="cert-list">
+            <div class="cert-item">
+              <div class="cert-icon">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="cert-name">CompTIA Security+</h4>
+                <p class="cert-org">Computing Technology Industry Association</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section-padding contact-section" id="contact">
+    <div class="container">
+      <div class="contact-card">
+        <div class="contact-content">
+          <span class="section-tag">05 / Encryption Decoded</span>
+          <h2 class="contact-title">Ready to initiate your next secure frontend pipeline?</h2>
+          <p class="contact-text">
+            I'm currently available for frontend contracts and full-time remote opportunities. Let's build something secure, responsive, and beautiful.
+          </p>
+          
+          <!-- Magnetic CTA Wrapper -->
+          <div class="magnetic-btn-wrap">
+            <a href="mailto:philipbenaddy@gmail.com" class="btn-contact">
+              philipbenaddy@gmail.com
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </a>
+          </div>
+
+          <div style="margin-top: 32px; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: var(--accent);">
+            📞 +233-55-385-5459
+          </div>
+
+          <div class="contact-socials">
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn</a>
+            <a href="mailto:philipbenaddy@gmail.com" class="social-link">Email</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-copy">
+          &copy; 2026 Philip Ben-Addy. Designed for maximum security & performance.
+        </div>
+        <div class="footer-brand">
+          ZERO-FRAMEWORK // VANILLA.JS
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script File -->
+  <script src="main.js"></script>
+</body>
+</html>
