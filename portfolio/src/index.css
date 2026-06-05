@@ -240,19 +240,28 @@ input:focus-visible {
 }
 .hero-role-label {
   color: var(--muted);
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
 }
 .hero-role-window {
   position: relative;
   height: 24px;
   min-width: 220px;
   overflow: hidden;
+  padding: 4px 12px;
+  background: rgba(var(--accent-rgb), 0.08);
+  border: 1px solid rgba(var(--accent-rgb), 0.2);
+  border-radius: 8px;
 }
 .hero-role-text {
   position: absolute;
-  left: 0;
+  left: 12px;
   color: var(--accent);
   font-weight: 600;
   white-space: nowrap;
+  font-size: 15px;
+  letter-spacing: 0.02em;
 }
 
 /* Subtitle */
@@ -534,8 +543,10 @@ footer:hover {
   .hero-stat { flex: 1 1 50%; }
   .hero-stat:nth-child(2) { border-right: none; }
   .hero-scroll-indicator { bottom: 130px; }
-  .hero-role-ticker { flex-direction: column; gap: 4px; }
-  .hero-role-window { min-width: unset; text-align: center; }
+  .hero-role-ticker { flex-direction: column; gap: 12px; align-items: center; }
+  .hero-role-label { display: block; text-align: center; margin-bottom: 8px; font-size: 12px; }
+  .hero-role-window { min-width: 200px; text-align: center; height: 32px; padding: 6px 16px; }
+  .hero-role-text { left: 16px; font-size: 17px; }
   
   /* Ensure section header is visible on mobile */
   .section-header {
